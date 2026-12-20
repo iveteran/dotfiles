@@ -1,5 +1,5 @@
-bind a send-prefix
-bind ^a last
+# prefix key:
+#  see ~/.tmux.conf
 
 # clear both screen and history
 bind -n C-l send-keys C-l \; run 'sleep 0.2' \; clear-history
